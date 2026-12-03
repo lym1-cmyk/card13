@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-HK">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>盤點藏在港人飲食中的 5 種一級致癌物</title>
+<link rel="stylesheet" href="https://miaoda.feishu.cn/fonts/css2?family=Noto+Sans+TC:wght@300;400;500;700;900&family=Noto+Serif+TC:wght@600;700;900&display=swap">
+<style>
+  :root{
+    --ink:#1f2328; --ink-2:#57606a; --ink-3:#8b949e; --line:#e6e8ec;
+    --bg:#f6f7f9; --card:#ffffff; --brand:#c0392b; --brand-soft:#fdecea;
+    --accent:#e67e22; --purple:#5b5bd6; --purple-soft:#f3f3fc; --radius:18px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0;}
+  html{scroll-behavior:smooth;}
+  body{
+    font-family:"Noto Sans TC","PingFang HK","Microsoft JhengHei",system-ui,-apple-system,sans-serif;
+    background:var(--bg); color:var(--ink); line-height:1.75; -webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:760px;margin:0 auto;padding:0 20px;}
+
+  /* 網站導航列 */
+  .topbar{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:20;}
+  .topbar-inner{max-width:760px;margin:0 auto;padding:14px 20px;display:flex;align-items:center;gap:14px;}
+  .brand{display:flex;align-items:center;gap:10px;}
+  .logo{width:38px;height:38px;border-radius:10px;background:linear-gradient(135deg,#c0392b,#e67e22);display:flex;align-items:center;justify-content:center;color:#fff;font-weight:900;font-size:16px;flex:none;}
+  .brand-name{font-weight:800;font-size:16px;line-height:1.2;}
+  .brand-sub{font-size:11px;color:var(--ink-3);}
+  .nav-links{margin-left:auto;display:flex;gap:18px;font-size:14px;}
+  .nav-links a{color:var(--ink-2);text-decoration:none;}
+  .nav-links a:hover{color:var(--brand);}
+  .nav-links a.active{color:var(--brand);font-weight:700;}
+  .nav-toggle{margin-left:auto;font-size:22px;color:var(--ink-2);display:none;}
+
+  /* 文章頭部 */
+  .breadcrumb{font-size:13px;color:var(--ink-3);margin-bottom:14px;}
+  .breadcrumb a{color:var(--ink-3);text-decoration:none;}
+  .article-meta{display:flex;align-items:center;gap:12px;margin:16px 0;font-size:13px;color:var(--ink-3);flex-wrap:wrap;}
+  .author{display:flex;align-items:center;gap:8px;}
+  .author-avatar{width:28px;height:28px;border-radius:50%;background:#dfe6ee;display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:700;color:var(--ink-2);}
+  .author-name{color:var(--ink);font-weight:500;}
+  .meta-divider{color:var(--line);}
+  .share{margin-left:auto;display:flex;gap:10px;}
+  .share span{width:32px;height:32px;border:1px solid var(--line);border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:14px;color:var(--ink-2);}
+
+  /* Hero */
+  .hero{padding:34px 0 10px;}
+  .tag{display:inline-block;background:var(--brand-soft);color:var(--brand);font-size:13px;font-weight:700;padding:5px 12px;border-radius:999px;margin-bottom:16px;}
+  h1{font-family:"Noto Serif TC","Noto Sans TC",serif;font-size:30px;line-height:1.4;font-weight:900;letter-spacing:.5px;}
+  .hero .lede{margin-top:14px;color:var(--ink-2);font-size:16px;}
+  .hero-img{width:100%;aspect-ratio:3/2;object-fit:cover;border-radius:var(--radius);margin-top:20px;box-shadow:0 4px 16px rgba(20,30,50,.12);}
+  .card-img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:14px;margin-top:16px;display:block;}
+
+  /* 文章 */
+  article{padding:18px 0 8px;}
+  .intro{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:20px 22px;margin-bottom:26px;color:var(--ink-2);font-size:15px;}
+  .intro strong{color:var(--ink);}
+
+  /* 卡片 */
+  .card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:24px 22px;margin-bottom:22px;box-shadow:0 2px 10px rgba(20,30,50,.05);}
+  .card-head{display:flex;gap:16px;align-items:flex-start;}
+  .num{flex:none;width:46px;height:46px;border-radius:14px;background:var(--brand);color:#fff;display:flex;align-items:center;justify-content:center;font-family:"Noto Serif TC",serif;font-weight:900;font-size:20px;}
+  .card:nth-child(2) .num{background:#d35400;}
+  .card:nth-child(3) .num{background:#8e44ad;}
+  .card:nth-child(4) .num{background:#16a085;}
+  .card:nth-child(5) .num{background:#2c3e50;}
+  .card-title h2{font-size:20px;font-weight:700;line-height:1.4;}
+  .card-title .en{font-size:13px;color:var(--ink-3);font-weight:400;margin-top:2px;}
+  .block{margin-top:18px;}
+  .block-label{display:inline-flex;align-items:center;gap:6px;font-size:13px;font-weight:700;color:var(--brand);margin-bottom:6px;}
+  .block-label::before{content:"";width:6px;height:6px;border-radius:50%;background:currentColor;}
+  .block p{font-size:15px;color:var(--ink-2);}
+  .scene{background:#fff8f2;border-left:3px solid var(--accent);padding:10px 14px;border-radius:0 10px 10px 0;font-size:14px;color:var(--ink);}
+  .scene b{color:var(--accent);}
+  .risk{background:var(--brand-soft);border-radius:12px;padding:12px 14px;font-size:14px;color:var(--ink);}
+  .risk b{color:var(--brand);}
+
+  /* 參考資料區塊 */
+  .refs{margin:34px 0 20px;}
+  .refs-box{border:2px solid var(--purple);border-radius:16px;background:#fff;overflow:hidden;}
+  .refs-toggle{width:100%;background:none;border:none;cursor:pointer;display:flex;align-items:center;justify-content:space-between;padding:18px 22px;font-family:inherit;}
+  .refs-toggle .title{font-size:17px;font-weight:700;color:var(--ink);}
+  .refs-toggle .count{font-size:14px;color:var(--ink-3);display:flex;align-items:center;gap:10px;}
+  .chev{display:inline-block;transition:transform .25s;color:var(--purple);font-size:16px;}
+  .refs-box.open .chev{transform:rotate(180deg);}
+  .refs-body{display:none;padding:0 22px 22px;}
+  .refs-box.open .refs-body{display:block;}
+  .refs-note{font-size:14px;color:var(--ink-2);margin-bottom:16px;}
+  .ref-item{padding-left:8px;}
+  .ref-item .src{font-weight:700;font-size:15px;}
+  .ref-item a{color:var(--purple);text-decoration:underline;font-size:14px;display:inline-block;margin-top:2px;}
+  .ref-item .desc{font-size:13.5px;color:var(--ink-2);margin-top:4px;}
+  .divider{border:none;border-top:1px solid var(--line);margin:22px 0;}
+  .refs-body p{font-size:14px;color:var(--ink-2);margin-bottom:14px;}
+  .refs-body ul{padding-left:22px;margin-bottom:14px;}
+  .refs-body li{font-size:14px;color:var(--ink-2);margin-bottom:10px;}
+  .policy-link{color:var(--purple);text-decoration:underline;font-size:14px;}
+  .sub-title{font-size:16px;font-weight:700;margin:6px 0 12px;}
+  .disclaimer{font-size:13px;color:var(--ink-3);padding:0 0 30px;line-height:1.8;}
+  .disclaimer p{margin-bottom:10px;}
+  footer{text-align:center;font-size:12px;color:var(--ink-3);padding:22px 0 40px;border-top:1px solid var(--line);}
+
+  @media (max-width:520px){
+    h1{font-size:24px;}
+    .card{padding:20px 18px;}
+    .num{width:40px;height:40px;font-size:17px;}
+    .nav-links{display:none;}
+    .nav-toggle{display:block;}
+  }
+</style>
+</head>
+<body>
+
+<!-- 網站導航列 -->
+<header class="topbar">
+  <div class="topbar-inner">
+    <div class="brand">
+      <div class="logo">樂</div>
+      <div>
+        <div class="brand-name">Hkplayandfun</div>
+        <div class="brand-sub">港人飲食生活情報站</div>
+      </div>
+    </div>
+    <nav class="nav-links">
+      <a href="#" onclick="return false;">首頁</a>
+      <a href="#" onclick="return false;" class="active">飲食健康</a>
+      <a href="#" onclick="return false;">親子生活</a>
+      <a href="#" onclick="return false;">話題專欄</a>
+    </nav>
+    <div class="nav-toggle">☰</div>
+  </div>
+</header>
+
+<div class="wrap">
+
+  <!-- Hero -->
+  <section class="hero">
+    <nav class="breadcrumb"><a href="#" onclick="return false;">首頁</a> / <a href="#" onclick="return false;">飲食健康</a> / 健康飲食</nav>
+    <span class="tag">家長必看</span>
+    <h1>盤點藏在港人飲食中的 5 種一級致癌物</h1>
+    <p class="lede">午餐肉、腸仔、鹹魚、酒精、發霉堅果、炭燒燒味……日常茶餐廳與家庭餐桌常見食物，當中哪些屬世衞列明的一級致癌物？以下逐一同大家拆解。</p>
+    <div class="article-meta">
+      <div class="author">
+        <div class="author-avatar">編</div>
+        <span class="author-name">編輯部</span>
+      </div>
+      <span>2026-12-03</span>
+      <span class="meta-divider">|</span>
+      <span>閱讀 12,480</span>
+      <div class="share"><span>f</span><span>✉</span><span>↗</span></div>
+    </div>
+    <!-- 圖1：加工肉類拼盤（橫幅） -->
+    <img class="hero-img" src="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/M1UZbtLJ8oVavOxnyu5cf9PanYD" alt="加工肉類拼盤：午餐肉、腸仔、臘腸、煙肉">
+  </section>
+
+  <article>
+    <div class="intro">
+      以下內容按食物類別整理，列出<strong>港人常見飲食場景、致癌機制與健康風險</strong>，方便大家閱讀時對照自己的日常飲食習慣。文章屬一般健康教育參考，並不能取代個人醫生診斷或治療建議。
+    </div>
+
+    <!-- 1 加工肉類 -->
+    <section class="card">
+      <div class="card-head">
+        <div class="num">01</div>
+        <div class="card-title">
+          <h2>加工肉類</h2>
+          <div class="en">午餐肉、腸仔、臘腸、煙肉</div>
+        </div>
+      </div>
+      <!-- 圖2：餐蛋麵 -->
+      <img class="card-img" src="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/P0b5boFpAoSwrxxNV73cLtjvnx4" alt="茶餐廳餐肉蛋公仔麵：午餐肉、煎蛋與公仔麵">
+      <div class="block">
+        <div class="block-label">港人飲食場景</div>
+        <p class="scene">茶餐廳<b>餐蛋麵</b>、早餐火腿通粉、煲仔飯臘味。</p>
+      </div>
+      <div class="block">
+        <div class="block-label">致癌機制</div>
+        <p>肉類在加工過程中加入的亞硝酸鹽（Nitrites）發色劑與防腐劑，會在胃部酸性環境中與蛋白質分解物（胺類）結合，生成強致癌物亞硝胺（Nitrosamines）。</p>
+      </div>
+      <div class="block">
+        <div class="block-label">健康風險</div>
+        <p class="risk">每日攝入 <b>50 克加工肉類</b>（約 1 片午餐肉或 1 條腸仔），患大腸癌的風險便會增加 <b>18%</b>。</p>
+      </div>
+    </section>
+
+    <!-- 2 中式鹹魚 -->
+    <section class="card">
+      <div class="card-head">
+        <div class="num">02</div>
+        <div class="card-title">
+          <h2>中式鹹魚</h2>
+          <div class="en">Chinese-style Salted Fish</div>
+        </div>
+      </div>
+      <!-- 圖3：中式鹹魚塊 -->
+      <img class="card-img" src="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/VTfZbUrhGo29flxQWe4cHUwdnmd" alt="中式鹹魚塊">
+      <div class="block">
+        <div class="block-label">港人飲食場景</div>
+        <p class="scene">鹹魚雞粒炒飯、<b>鹹魚蒸肉餅</b>。</p>
+      </div>
+      <div class="block">
+        <div class="block-label">致癌機制</div>
+        <p>世衞 IARC 特別將「中式鹹魚」獨立列為一級致癌物。高鹽醃製與暴露晾曬過程中會產生大量亞硝基化合物，加上發酵過程中產生的毒素，對鼻咽黏膜有強烈毒性。</p>
+      </div>
+      <div class="block">
+        <div class="block-label">健康風險</div>
+        <p class="risk">流行病學證實，長期或幼年時期頻繁食用中式鹹魚，與<b>鼻咽癌（Nasopharyngeal Carcinoma）</b>的發病率呈顯著正相關。</p>
+      </div>
+    </section>
+
+    <!-- 3 酒精飲料 -->
+    <section class="card">
+      <div class="card-head">
+        <div class="num">03</div>
+        <div class="card-title">
+          <h2>酒精飲料</h2>
+          <div class="en">啤酒、紅酒、日本酒、烈酒</div>
+        </div>
+      </div>
+      <!-- 圖4：酒精飲料 -->
+      <img class="card-img" src="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/OJk0b26DRonvd6xLD9Rcijwinve" alt="啤酒、紅酒與烈酒">
+      <div class="block">
+        <div class="block-label">港人飲食場景</div>
+        <p class="scene">應酬飲酒、<b>Happy Hour</b>、餐旁伴飲。</p>
+      </div>
+      <div class="block">
+        <div class="block-label">致癌機制</div>
+        <p>酒精進入體內後，經乙醇脫氫酶代謝為乙醛（Acetaldehyde）。乙醛是一級致癌物，會直接破壞 DNA 的修復機制並誘發基因突變。</p>
+      </div>
+      <div class="block">
+        <div class="block-label">健康風險</div>
+        <p class="risk">酒精攝入與食道癌、肝癌、乳癌、大腸癌等<b>至少 7 種癌症</b>直接相關。世衞已明確聲明：「對於癌症預防而言，沒有安全的飲酒量。」</p>
+      </div>
+    </section>
+
+    <!-- 4 黃曲黴素 -->
+    <section class="card">
+      <div class="card-head">
+        <div class="num">04</div>
+        <div class="card-title">
+          <h2>黃曲黴素</h2>
+          <div class="en">Aflatoxin：發霉堅果、劣質花生醬、發霉木砧板</div>
+        </div>
+      </div>
+      <!-- 圖5：花生醬與花生 -->
+      <img class="card-img" src="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/DudqbOKlFoGhhxxS11icb8hBnLd" alt="花生醬與帶殼花生置於木桌上">
+      <div class="block">
+        <div class="block-label">港人飲食場景</div>
+        <p class="scene">格仔餅／西多士抹花生醬、久置不當的堅果、未徹底乾燥的<b>木竹砧板與木筷</b>。</p>
+      </div>
+      <div class="block">
+        <div class="block-label">致癌機制</div>
+        <p>由黃曲黴菌（Aspergillus flavus）產生的次級代謝產物，具有極強的肝臟毒性，且耐高溫高達 280°C，一般烹調煮沸根本無法破壞其結構。</p>
+      </div>
+      <div class="block">
+        <div class="block-label">健康風險</div>
+        <p class="risk">黃曲黴素是目前已知最強烈的化學致癌物之一，長期微量攝入會急劇增加患<b>肝癌</b>的風險，尤以乙型肝炎帶菌者最為危險。</p>
+      </div>
+    </section>
+
+    <!-- 5 苯駢芘與多環芳香羥 -->
+    <section class="card">
+      <div class="card-head">
+        <div class="num">05</div>
+        <div class="card-title">
+          <h2>苯駢芘與多環芳香羥</h2>
+          <div class="en">Benzo[a]pyrene / PAHs：炭燒燒味、高溫煎炸食物</div>
+        </div>
+      </div>
+      <!-- 圖6：叉燒燒鵝燒味 -->
+      <img class="card-img" src="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/NJXxbyUbdoHd8WxRGeTcw0kwnmd" alt="叉燒與燒鵝燒味三拼">
+      <div class="block">
+        <div class="block-label">港人飲食場景</div>
+        <p class="scene">廣式叉燒、燒鵝、炭火燒烤、重複高溫炸油條／薯條。</p>
+      </div>
+      <div class="block">
+        <div class="block-label">致癌機制</div>
+        <p>當油脂在高溫（超過 200°C）或直接接觸炭火滴落時，肉類中的蛋白質與油脂會發生不完全燃燒，產生苯駢芘等多環芳香化合物（PAHs），附著在食物焦黑的表面或隨油煙吸入體內。</p>
+      </div>
+      <div class="block">
+        <div class="block-label">健康風險</div>
+        <p class="risk">長期食用燒焦肉類容易引發<b>胃癌、大腸癌及肺癌</b>。</p>
+      </div>
+    </section>
+
+    <!-- 參考資料與內容製作說明 -->
+    <section class="refs">
+      <div class="refs-box open" id="refsBox">
+        <button class="refs-toggle" type="button" aria-expanded="true">
+          <span class="title">參考資料與內容製作說明</span>
+          <span class="count">1 項資料 <span class="chev">▲</span></span>
+        </button>
+        <div class="refs-body">
+          <p class="refs-note">以下為按文章主題補充的延伸閱讀，並非 AI 原始生成來源，亦不代表已逐項證實本文的數字、療效或完成醫學審閱。</p>
+
+          <div class="ref-item">
+            <div class="src">1. WHO 國際癌症研究機構（IARC）</div>
+            <a href="#" onclick="return false;">紅肉與加工肉類的致癌危害評估（新視窗）</a>
+            <div class="desc">主題延伸閱讀：紅肉與加工肉類的致癌危害評估。</div>
+          </div>
+
+          <hr class="divider">
+
+          <p>本站部分健康文章使用 AI 輔助撰寫。原文的引用資料及醫學審閱聲明尚未逐項核實；文章不能取代個人醫療評估。</p>
+
+          <ul>
+            <li>IARC 此來源只涵蓋紅肉及加工肉評估，不足以證實原文整份「五種一級致癌物」清單；危害分類亦不等同每次進食的風險大小。</li>
+          </ul>
+
+          <p>未提供可核實的具名作者及個別醫學審閱資料；來源連結並不代表醫生已審閱。</p>
+
+          <a class="policy-link" href="#" onclick="return false;">內容及修訂政策</a>
+
+          <hr class="divider">
+
+          <div class="sub-title">內容修訂紀錄</div>
+          <ul>
+            <li>原文未附可核實審閱者資料，已移除「醫學顧問團隊已審核」的概括聲明；並未新增醫生審閱。</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <div class="disclaimer">
+      <p>藥物批准、篩查建議及收費資料可能因地區及時間而異，請查閱來源原文和香港相關機構的現行安排；不要自行更改治療。</p>
+      <p>內容供一般健康教育參考，不能代替個人診斷或治療建議。</p>
+    </div>
+  </article>
+</div>
+
+<footer>© Hkplayandfun · 飲食健康資訊整理</footer>
+
+<script>
+  const box = document.getElementById('refsBox');
+  const btn = box.querySelector('.refs-toggle');
+  btn.addEventListener('click', () => {
+    const open = box.classList.toggle('open');
+    btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+</script>
+</body>
+</html>
